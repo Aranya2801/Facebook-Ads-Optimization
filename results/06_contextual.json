@@ -1,0 +1,44 @@
+[
+  {
+    "scenario": "as observed (no interaction)",
+    "policy": "Thompson (no context)",
+    "regret_mean": 154.2449951171875,
+    "regret_std": 49.547000885009766,
+    "share_contexts_with_different_best_ad": 0.0
+  },
+  {
+    "scenario": "as observed (no interaction)",
+    "policy": "LinUCB a=0.1",
+    "regret_mean": 313.8710021972656,
+    "regret_std": 92.54299926757812,
+    "share_contexts_with_different_best_ad": 0.0
+  },
+  {
+    "scenario": "as observed (no interaction)",
+    "policy": "LinUCB a=0.3",
+    "regret_mean": 380.6969909667969,
+    "regret_std": 55.233001708984375,
+    "share_contexts_with_different_best_ad": 0.0
+  },
+  {
+    "scenario": "injected interactions",
+    "policy": "Thompson (no context)",
+    "regret_mean": 550.875,
+    "regret_std": 22.31999969482422,
+    "share_contexts_with_different_best_ad": 0.665
+  },
+  {
+    "scenario": "injected interactions",
+    "policy": "LinUCB a=0.1",
+    "regret_mean": 362.7130126953125,
+    "regret_std": 98.38600158691406,
+    "share_contexts_with_different_best_ad": 0.665
+  },
+  {
+    "scenario": "injected interactions",
+    "policy": "LinUCB a=0.3",
+    "regret_mean": 365.1969909667969,
+    "regret_std": 76.06900024414062,
+    "share_contexts_with_different_best_ad": 0.665
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "family": "Thompson prior strength",
+    "value": 50.0,
+    "regret_mean": 61.3880615234375,
+    "regret_p90": 118.909423828125
+  },
+  {
+    "family": "UCB1 c",
+    "value": 0.1,
+    "regret_mean": 66.02359008789062,
+    "regret_p90": 87.80091857910156
+  },
+  {
+    "family": "eps-greedy decay const",
+    "value": 5.0,
+    "regret_mean": 145.58529663085938,
+    "regret_p90": 563.229736328125
+  },
+  {
+    "family": "eps-greedy eps",
+    "value": 0.1,
+    "regret_mean": 240.10183715820312,
+    "regret_p90": 502.6681823730469
+  }
+]

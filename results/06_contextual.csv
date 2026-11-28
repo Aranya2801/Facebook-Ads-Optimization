@@ -1,0 +1,7 @@
+scenario,policy,regret_mean,regret_std,share_contexts_with_different_best_ad
+as observed (no interaction),Thompson (no context),154.24515,49.547356,0.0
+as observed (no interaction),LinUCB a=0.1,313.8714,92.5434,0.0
+as observed (no interaction),LinUCB a=0.3,380.69696,55.23281,0.0
+injected interactions,Thompson (no context),550.8749,22.320015,0.6650833333333334
+injected interactions,LinUCB a=0.1,362.7126,98.38572,0.6650833333333334
+injected interactions,LinUCB a=0.3,365.1971,76.06854,0.6650833333333334

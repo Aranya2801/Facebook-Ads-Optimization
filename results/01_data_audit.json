@@ -1,0 +1,66 @@
+{
+  "click_matrix": {
+    "best": "Ad 4",
+    "best_ctr": 0.26166666666666666,
+    "second": "Ad 9",
+    "second_ctr": 0.20806666666666668,
+    "gap": 0.05359999999999998,
+    "ab_impressions_per_arm": 981
+  },
+  "campaign_log": {
+    "best": "Lead_Gen_H",
+    "best_ctr": 0.12172050000000001,
+    "second": "Catalog_Sales_J",
+    "second_ctr": 0.11065501666666668,
+    "gap": 0.011065483333333334,
+    "ab_impressions_per_arm": 13164
+  },
+  "context_tests": {
+    "placement": {
+      "main_effect_LR": 9.32487496525573,
+      "main_df": 5,
+      "main_p": 0.09678678677354405,
+      "interaction_LR": 35.06241747907188,
+      "interaction_df": 45,
+      "interaction_p": 0.8564854156397596
+    },
+    "device": {
+      "main_effect_LR": 2.031730442191474,
+      "main_df": 2,
+      "main_p": 0.362089007214536,
+      "interaction_LR": 19.571187877183547,
+      "interaction_df": 18,
+      "interaction_p": 0.3574712505445669
+    },
+    "age_group": {
+      "main_effect_LR": 1.7180006815469824,
+      "main_df": 4,
+      "main_p": 0.7874452388062074,
+      "interaction_LR": 30.95619200215151,
+      "interaction_df": 36,
+      "interaction_p": 0.7071480119683198
+    },
+    "gender": {
+      "main_effect_LR": 8.638260894469568,
+      "main_df": 2,
+      "main_p": 0.01331145352258024,
+      "interaction_LR": 13.21609116779291,
+      "interaction_df": 18,
+      "interaction_p": 0.7785789667047353
+    }
+  },
+  "leaky_columns": [
+    "ctr",
+    "link_click_rate",
+    "relevance_score",
+    "quality_ranking",
+    "engagement_rate",
+    "cpc_usd",
+    "roas"
+  ],
+  "drift": {
+    "ctr_start": 0.069,
+    "ctr_end": 0.0781915,
+    "days_where_ad_ranking_changes": 0
+  }
+}

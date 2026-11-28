@@ -1,0 +1,35 @@
+{
+  "temporal_split_round": 960.2000000000007,
+  "noise_floor_wmse": 1.3389739610333529e-05,
+  "models": [
+    {
+      "model": "per-ad mean",
+      "test_wmse": 2.4e-05,
+      "test_R2": 0.970627,
+      "mse_over_noise_floor": 1.803981
+    },
+    {
+      "model": "GBM, pre-serve only",
+      "test_wmse": 1.4e-05,
+      "test_R2": 0.982704,
+      "mse_over_noise_floor": 1.062278
+    },
+    {
+      "model": "GBM, with leaky columns",
+      "test_wmse": 7e-06,
+      "test_R2": 0.99191,
+      "mse_over_noise_floor": 0.496843
+    },
+    {
+      "model": "oracle (true CTR)",
+      "test_wmse": 1.3e-05,
+      "test_R2": 0.983935,
+      "mse_over_noise_floor": 0.98665
+    }
+  ],
+  "high_ctr_auc_random_cv": {
+    "pre-serve only": 0.9802416666666666,
+    "with leaky columns": 0.9986576388888888,
+    "ad_name only": 0.9870333333333333
+  }
+}

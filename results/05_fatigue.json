@@ -1,0 +1,58 @@
+[
+  {
+    "policy": "UCB-Tuned",
+    "regret_fatigue": 621.0599975585938,
+    "regret_before_change": 124.4000015258789,
+    "regret_after_change": 496.6600036621094,
+    "regret_no_change": 144.75,
+    "new_best_rate_last10pct": 0.7599999904632568
+  },
+  {
+    "policy": "KL-UCB",
+    "regret_fatigue": 625.719970703125,
+    "regret_before_change": 152.30999755859375,
+    "regret_after_change": 473.4100036621094,
+    "regret_no_change": 180.0500030517578,
+    "new_best_rate_last10pct": 0.75
+  },
+  {
+    "policy": "Thompson",
+    "regret_fatigue": 796.8200073242188,
+    "regret_before_change": 112.01000213623047,
+    "regret_after_change": 684.8200073242188,
+    "regret_no_change": 125.12999725341797,
+    "new_best_rate_last10pct": 0.7900000214576721
+  },
+  {
+    "policy": "Discounted TS (0.999)",
+    "regret_fatigue": 877.510009765625,
+    "regret_before_change": 443.8399963378906,
+    "regret_after_change": 433.6700134277344,
+    "regret_no_change": 857.4500122070312,
+    "new_best_rate_last10pct": 0.5099999904632568
+  },
+  {
+    "policy": "Discounted TS (0.9998)",
+    "regret_fatigue": 585.469970703125,
+    "regret_before_change": 190.9600067138672,
+    "regret_after_change": 394.5,
+    "regret_no_change": 322.19000244140625,
+    "new_best_rate_last10pct": 0.800000011920929
+  },
+  {
+    "policy": "Discounted TS (0.9999)",
+    "regret_fatigue": 618.3900146484375,
+    "regret_before_change": 148.47000122070312,
+    "regret_after_change": 469.9200134277344,
+    "regret_no_change": 225.17999267578125,
+    "new_best_rate_last10pct": 0.8399999737739563
+  },
+  {
+    "policy": "Discounted UCB (0.9998)",
+    "regret_fatigue": 1516.739990234375,
+    "regret_before_change": 828.6099853515625,
+    "regret_after_change": 688.1400146484375,
+    "regret_no_change": 1581.22998046875,
+    "new_best_rate_last10pct": 0.2800000011920929
+  }
+]

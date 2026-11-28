@@ -1,0 +1,34 @@
+[
+  {
+    "policy": "Uniform",
+    "online_ctr": 0.12416,
+    "replay_mean": 0.12333,
+    "replay_std": 0.00901,
+    "bias": -0.00084,
+    "replay_steps": 1503
+  },
+  {
+    "policy": "eps-greedy (0.1)",
+    "online_ctr": 0.21768,
+    "replay_mean": 0.21443,
+    "replay_std": 0.03335,
+    "bias": -0.00326,
+    "replay_steps": 1503
+  },
+  {
+    "policy": "UCB-Tuned",
+    "online_ctr": 0.21464,
+    "replay_mean": 0.21343,
+    "replay_std": 0.01653,
+    "bias": -0.00121,
+    "replay_steps": 1503
+  },
+  {
+    "policy": "Thompson",
+    "online_ctr": 0.21533,
+    "replay_mean": 0.21711,
+    "replay_std": 0.0141,
+    "bias": 0.00178,
+    "replay_steps": 1503
+  }
+]
